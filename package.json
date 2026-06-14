@@ -1,0 +1,18 @@
+{
+  "name": "marketpulse-ai",
+  "version": "1.0.0",
+  "description": "MarketPulse AI - Market sentiment and trend analysis",
+  "main": "index.js",
+  "scripts": {
+    "dev": "streamlit run dashboard/app.py",
+    "start": "streamlit run dashboard/app.py",
+    "install-deps": "pip install -r requirements.txt"
+  },
+  "keywords": [
+    "streamlit",
+    "sentiment-analysis",
+    "market-trends"
+  ],
+  "author": "",
+  "license": "MIT"
+}

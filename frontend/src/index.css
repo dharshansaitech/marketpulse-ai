@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  background: #050B18;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #F1F5F9;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track  { background: #0A1020; }
+::-webkit-scrollbar-thumb  { background: #1E2D45; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6366F1; }
+
+.glass {
+  background: rgba(10,16,32,0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(30,45,69,0.7);
+  border-radius: 16px;
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #ffffff 0%, #c7d2fe 40%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-top-blue   { border-top: 2px solid; border-image: linear-gradient(90deg,#06B6D4,#3B82F6) 1; }
+.card-top-green  { border-top: 2px solid; border-image: linear-gradient(90deg,#10FDAA,#06D6A0) 1; }
+.card-top-red    { border-top: 2px solid; border-image: linear-gradient(90deg,#FF4757,#FF6B9D) 1; }
+.card-top-purple { border-top: 2px solid; border-image: linear-gradient(90deg,#8B5CF6,#6366F1) 1; }
+.card-top-amber  { border-top: 2px solid; border-image: linear-gradient(90deg,#F59E0B,#F97316) 1; }
+.card-top-cyan   { border-top: 2px solid; border-image: linear-gradient(90deg,#22D3EE,#06B6D4) 1; }
+
+.live-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #10FDAA;
+  box-shadow: 0 0 8px #10FDAA;
+  animation: pulse-dot 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%,100% { opacity:1; transform:scale(1); }
+  50%      { opacity:0.4; transform:scale(0.85); }
+}
+
+.progress-bar {
+  height: 3px;
+  background: linear-gradient(90deg, #6366F1, #06B6D4, #10FDAA);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+  border-radius: 3px;
+}
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.sec-hdr {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.7rem; font-weight: 700; color: #94A3B8;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  padding-bottom: 10px; border-bottom: 1px solid rgba(30,45,69,0.6);
+  margin: 24px 0 14px;
+}
+.sec-hdr::before {
+  content: ''; width: 3px; height: 14px; border-radius: 2px; flex-shrink: 0;
+  background: linear-gradient(180deg, #6366F1, #06B6D4);
+}
